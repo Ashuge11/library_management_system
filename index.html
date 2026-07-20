@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>📚 Library Management System</h1>
+    <div class="container">
+        <h2>Add Book</h2>
+        <form id="bookform">
+            <input
+               type="text"
+               id="title"
+               placeholder="Book Title"
+               required
+               >
+            <input
+               type="text"
+               id="author"
+               placeholder="Author Name"
+               required
+               >
+            <input
+               type="text"
+               id="category"
+               placeholder="category"
+               required
+               >
+               <button type="submit">
+                    Add Book
+               </button>
+        </form>
+        <hr>
+          <h2>Book List</h2>
+
+        <div id="bookList">
+
+            <div class="book-card">
+                <h3>Clean Code</h3>
+                <p><strong>Author:</strong> Robert C. Martin</p>
+                <p><strong>Category:</strong> Programming</p>
+                <button>Edit</button>
+                <button>Delete</button>
+            </div>
+
+            <div class="book-card">
+                <h3>Eloquent JavaScript</h3>
+                <p><strong>Author:</strong> Marijn Haverbeke</p>
+                <p><strong>Category:</strong> JavaScript</p>
+                <button>Edit</button>
+                <button>Delete</button>
+            </div>
+
+            <div class="book-card">
+                <h3>Atomic Habits</h3>
+                <p><strong>Author:</strong> James Clear</p>
+                <p><strong>Category:</strong> Self Help</p>
+                <button>Edit</button>
+                <button>Delete</button>
+            </div>
+
+        </div>
+
+    </div>
+     <script src="script.js"></script>
+</body>
+</html>
